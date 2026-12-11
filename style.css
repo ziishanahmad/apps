@@ -16,3 +16,7 @@ a{color:var(--accent)}
 ul{padding-left:1.2em}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
 .links a{display:inline-block;margin-right:16px}
+.brandfoot{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.brandfoot img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.brandfoot .bname{font-weight:700;color:var(--fg)}
+.brandfoot a{margin-left:2px}
